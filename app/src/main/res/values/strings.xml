@@ -1,3 +1,19 @@
 <resources>
-    <string name="app_name">Kidsy</string>
+    <!-- App name shown under the launcher icon -->
+    <string name="app_name">Kids-Learning</string>
+
+    <!-- Home screen -->
+    <string name="app_title_kids_learning">Kids-Learning</string>
+    <string name="home_choose_alphabet">Choose an alphabet</string>
+    <string name="home_arabic_alphabet">Arabic Alphabet</string>
+    <string name="home_french_alphabet">French Alphabet</string>
+
+    <!-- Alphabet list screen -->
+    <string name="letters_screen_title_placeholder">Alphabet</string>
+
+    <!-- Tracing screen -->
+    <string name="tracing_clear">Clear / Retry</string>
+    <string name="tracing_repeat_sound">Repeat sound</string>
+    <string name="tracing_next_letter">Next letter</string>
+    <string name="tracing_finished_message">Great job! You finished all letters.</string>
 </resources>
